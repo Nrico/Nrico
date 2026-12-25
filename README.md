@@ -1,6 +1,6 @@
 # Enrico Lorenzo
 
-I'm a multimedia artist in Taos, New Mexico. I make browser games and tools, tiny screens with a life of their own, 3D printed toys, and paintings.
+I'm a multimedia artist in Taos, New Mexico. I make browser games and tools, tiny screens with a life of their own, 3D printed toys and robots, and paintings.
 
 [![Things to play, build and print: the front page of my projects](https://nrico.github.io/images/share.png)](https://nrico.github.io/)
 
@@ -26,7 +26,16 @@ Most of these install from a web page with a USB cable.
 - **[Pico Inky Art Engine](https://github.com/Nrico/pico-inky-art-engine)**: e-paper that draws itself a new picture every minute
 - **[Screen Hub](https://github.com/Nrico/screenhub)**: one Mac runs all the little screens around the house
 
-### Print and build
+### Robots to print and build
+
+Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.
+
+- **[Four-Servo Dog](https://github.com/Nrico/four-servo-dog)**: drive it from your phone
+- **[One-Motor Dog](https://github.com/Nrico/one-motor-dog)** and **[One-Motor Beetle](https://github.com/Nrico/one-motor-beetle)**: walkers with one motor and no code
+- **[Two-Servo Walker](https://github.com/Nrico/two-servo-walker)**: four legs, two servos, steered from your keyboard
+- **[Self-Charging Rover](https://github.com/Nrico/charging-rover)**: a rover and its dock, with the driving program still to be written
+
+### More to print and build
 
 - **[Crank Toys](https://nrico.github.io/crank-toys/)**: a jackalope, a Santa, a hippogriff and a snowy owl you crank by hand
 - **[Robot Arm Teacher](https://github.com/Nrico/RobotArm)**: move an arm with your keyboard, then watch it repeat the moves
