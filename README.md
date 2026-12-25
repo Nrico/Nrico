@@ -24,9 +24,11 @@ Most of these install from a web page with a USB cable.
 - **[Pocket Explorer](https://nrico.github.io/pocket-explorer/)** and **[Molecule Sim](https://nrico.github.io/molecule-sim/)**: tools and small science
 - **[Desk Companion](https://github.com/Nrico/desk-companion)**: a character that talks using a language model on your own computer
 - **[Pico Inky Art Engine](https://github.com/Nrico/pico-inky-art-engine)**: e-paper that draws itself a new picture every minute
+- **[Screen Hub](https://github.com/Nrico/screenhub)**: one Mac runs all the little screens around the house
 
 ### Print and build
 
 - **[Crank Toys](https://nrico.github.io/crank-toys/)**: a jackalope, a Santa, a hippogriff and a snowy owl you crank by hand
+- **[Robot Arm Teacher](https://github.com/Nrico/RobotArm)**: move an arm with your keyboard, then watch it repeat the moves
 
 More at [enricolorenzo.com](https://enricolorenzo.com), and paintings at [enricotrujillo.com](https://enricotrujillo.com).
