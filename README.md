@@ -48,7 +48,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 <details>
 <summary><b>Robots to print and build</b></summary>
 
-Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.
+Yeti Buddy is printed and working. An early beetle has been printed too. The rest are designed and simulated.
 
 - **[Yeti Buddy](https://nrico.github.io/yeti-buddy/)**: a desk yeti with a tiny screen for a face and a belly that glows
 - **[Four-Servo Dog](https://github.com/Nrico/four-servo-dog)**: drive it from your phone
