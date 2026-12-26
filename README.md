@@ -28,6 +28,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 <details>
 <summary><b>In your browser</b></summary>
 
+- **[MIDI Instruments](https://nrico.github.io/midi-instruments/)**: two synths, two grooveboxes and a light show, played from a MIDI keyboard or computer keys
 - **[Workday Seven](https://nrico.github.io/workday-seven/)**: a seven-minute movement break for the office
 - **[Computer Confidence](https://nrico.github.io/computer-confidence/)**: five short games that teach the basics
 - **[Linocut Cutter](https://nrico.github.io/linocut-cutter/)**: turns a drawing into a cutting file for a linocut block
