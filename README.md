@@ -50,6 +50,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 
 Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.
 
+- **[Yeti Buddy](https://nrico.github.io/yeti-buddy/)**: a desk yeti with a tiny screen for a face and a belly that glows
 - **[Four-Servo Dog](https://github.com/Nrico/four-servo-dog)**: drive it from your phone
 - **[One-Motor Dog](https://github.com/Nrico/one-motor-dog)** and **[One-Motor Beetle](https://github.com/Nrico/one-motor-beetle)**: walkers with one motor and no code
 - **[Two-Servo Walker](https://github.com/Nrico/two-servo-walker)**: four legs, two servos, steered from your keyboard
