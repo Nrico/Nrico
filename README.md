@@ -34,6 +34,8 @@ Designed and simulated. The beetle is the only one printed so far, and that was 
 - **[One-Motor Dog](https://github.com/Nrico/one-motor-dog)** and **[One-Motor Beetle](https://github.com/Nrico/one-motor-beetle)**: walkers with one motor and no code
 - **[Two-Servo Walker](https://github.com/Nrico/two-servo-walker)**: four legs, two servos, steered from your keyboard
 - **[Self-Charging Rover](https://github.com/Nrico/charging-rover)**: a rover and its dock, with the driving program still to be written
+- **[Snap-Together Arm](https://github.com/Nrico/snap-arm-esp32)**: picks up a cork, driven from your phone
+- **[Snap-Together Arm, CyberBrick version](https://github.com/Nrico/snap-arm-cyberbrick)**: two fingers that close from the sides, with no soldering
 
 ### More to print and build
 
