@@ -6,27 +6,47 @@ I'm a multimedia artist in Taos, New Mexico. I make browser games and tools, tin
 
 **[See everything with pictures](https://nrico.github.io/)**
 
-### Open in your browser
+## Start with these
 
+- **[Neon games](https://nrico.github.io/neon-games/)**: seventeen tiny games for a tiny screen, installed from a web page
 - **[Ukulele Buddy](https://nrico.github.io/ukulele-buddy/)**: hear a song, strum along, or let it listen while you play
+- **[Analog Instruments](https://nrico.github.io/analog-instruments/)**: a working slide rule, abacus, sextant and more, in your browser
+- **[Pico Inky Art Engine](https://github.com/Nrico/pico-inky-art-engine)**: e-paper that draws itself a new picture every minute
+- **[Crank Toys](https://nrico.github.io/crank-toys/)**: a jackalope, a Santa, a hippogriff and a snowy owl you crank by hand
+- **[Forest Friends](https://nrico.github.io/forest-friends/)**: a meadow of little animals that carry on without you
+
+## On my desk over the years
+
+I've been posting small hardware experiments here since [2016](https://github.com/Nrico/Circuit-Playground).
+
+| [Light sensor, 2022](https://github.com/Nrico/MagTagLightSensor) | [Power outage counter, 2023](https://github.com/Nrico/MagTag_Power_Outage_Counter) |
+|---|---|
+| <img src="images/light-sensor-2022.jpg" height="215" alt="Photo of a small e-paper board resting on a laptop keyboard, showing the light value 575"> | <img src="images/power-outages-2023.png" height="215" alt="Photo of a small e-paper board on a wooden desk that reads Power Outages: 19"> |
+
+## Everything else
+
+<details>
+<summary><b>In your browser</b></summary>
+
 - **[Workday Seven](https://nrico.github.io/workday-seven/)**: a seven-minute movement break for the office
 - **[Computer Confidence](https://nrico.github.io/computer-confidence/)**: five short games that teach the basics
-- **[Analog Instruments](https://nrico.github.io/analog-instruments/)**: a working slide rule, abacus, sextant and more
-- **[CNC Linoleum G-code Generator](https://nrico.github.io/CarbideCreateConverter/)**: turns a drawing into a cutting file for linocut
+- **[Linocut Cutter](https://nrico.github.io/linocut-cutter/)**: turns a drawing into a cutting file for a linocut block
 
-### Put on a small board
+</details>
 
-Most of these install from a web page with a USB cable.
+<details>
+<summary><b>On a small board or screen</b></summary>
 
-- **[Neon games](https://nrico.github.io/neon-games/)**: seventeen tiny games
-- **[Forest Friends](https://nrico.github.io/forest-friends/)**, **[Curls](https://nrico.github.io/curls/)** and **[Cell Life](https://nrico.github.io/cell-life/)**: little worlds that carry on without you
+- **[Curls](https://nrico.github.io/curls/)** and **[Cell Life](https://nrico.github.io/cell-life/)**: little worlds that carry on without you
 - **[FM Worlds](https://nrico.github.io/fm-worlds/)**, **[Motion Garden](https://nrico.github.io/motion-garden/)** and **[Yellow Board Instruments](https://nrico.github.io/cyd-instruments/)**: music you tilt and touch
 - **[Pocket Explorer](https://nrico.github.io/pocket-explorer/)** and **[Molecule Sim](https://nrico.github.io/molecule-sim/)**: tools and small science
 - **[Desk Companion](https://github.com/Nrico/desk-companion)**: a character that talks using a language model on your own computer
-- **[Pico Inky Art Engine](https://github.com/Nrico/pico-inky-art-engine)**: e-paper that draws itself a new picture every minute
 - **[Screen Hub](https://github.com/Nrico/screenhub)**: one Mac runs all the little screens around the house
 
-### Robots to print and build
+</details>
+
+<details>
+<summary><b>Robots to print and build</b></summary>
 
 Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.
 
@@ -36,10 +56,8 @@ Designed and simulated. The beetle is the only one printed so far, and that was 
 - **[Self-Charging Rover](https://github.com/Nrico/charging-rover)**: a rover and its dock, with the driving program still to be written
 - **[Snap-Together Arm](https://github.com/Nrico/snap-arm-esp32)**: picks up a cork, driven from your phone
 - **[Snap-Together Arm, CyberBrick version](https://github.com/Nrico/snap-arm-cyberbrick)**: two fingers that close from the sides, with no soldering
-
-### More to print and build
-
-- **[Crank Toys](https://nrico.github.io/crank-toys/)**: a jackalope, a Santa, a hippogriff and a snowy owl you crank by hand
 - **[Robot Arm Teacher](https://github.com/Nrico/RobotArm)**: move an arm with your keyboard, then watch it repeat the moves
+
+</details>
 
 More at [enricolorenzo.com](https://enricolorenzo.com), and paintings at [enricotrujillo.com](https://enricotrujillo.com).
