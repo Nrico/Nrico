@@ -40,6 +40,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 <summary><b>On a small board or screen</b></summary>
 
 - **[Curls](https://nrico.github.io/curls/)** and **[Cell Life](https://nrico.github.io/cell-life/)**: little worlds that carry on without you
+- **[Pico Aquarium](https://nrico.github.io/pico-aquarium/)**: a fish tank that runs its own food chain, in your browser or on a Pico
 - **[FM Worlds](https://nrico.github.io/fm-worlds/)**, **[Motion Garden](https://nrico.github.io/motion-garden/)** and **[Yellow Board Instruments](https://nrico.github.io/cyd-instruments/)**: music you tilt and touch
 - **[Pocket Explorer](https://nrico.github.io/pocket-explorer/)** and **[Molecule Sim](https://nrico.github.io/molecule-sim/)**: tools and small science
 - **[Desk Companion](https://github.com/Nrico/desk-companion)**: a character that talks using a language model on your own computer
