@@ -1,4 +1,4 @@
-# Enrico Lorenzo
+# Enrico
 
 I'm a multimedia artist in Taos, New Mexico. I make browser games and tools, tiny screens with a life of their own, 3D printed toys and robots, and paintings.
 
