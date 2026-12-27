@@ -30,6 +30,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 
 - **[Ridgeline](https://nrico.github.io/ridgeline/)**: pick a landscape, then play and hum over the band that comes with it
 - **[MIDI Instruments](https://nrico.github.io/midi-instruments/)**: two synths, two grooveboxes and a light show, played from a MIDI keyboard or computer keys
+- **[Soniquete](https://nrico.github.io/soniquete/)**: pick a flamenco style and sing over it, with the count, a guide voice and Spanish verses to follow
 - **[Compás](https://nrico.github.io/compas/)**: a flamenco band you direct, with palmas, cajón, guitar and bass
 - **[Singing Tools](https://nrico.github.io/singing-tools/)**: loop your voice, hum a ukulele song, or see your pitch
 - **[Workday Seven](https://nrico.github.io/workday-seven/)**: a seven-minute movement break for the office
