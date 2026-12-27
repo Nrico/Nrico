@@ -28,6 +28,7 @@ I've been posting small hardware experiments here since [2016](https://github.co
 <details>
 <summary><b>In your browser</b></summary>
 
+- **[Ridgeline](https://nrico.github.io/ridgeline/)**: pick a landscape, then play and hum over the band that comes with it
 - **[MIDI Instruments](https://nrico.github.io/midi-instruments/)**: two synths, two grooveboxes and a light show, played from a MIDI keyboard or computer keys
 - **[Compás](https://nrico.github.io/compas/)**: a flamenco band you direct, with palmas, cajón, guitar and bass
 - **[Singing Tools](https://nrico.github.io/singing-tools/)**: loop your voice, hum a ukulele song, or see your pitch
